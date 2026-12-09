@@ -1,0 +1,23 @@
+# Database data (never commit)
+db-data/
+
+# WordPress core comes from the Docker image; only track wp-content
+wp-data/*
+!wp-data/wp-content/
+wp-data/wp-content/upgrade/
+wp-data/wp-content/cache/
+wp-data/wp-content/debug.log
+
+# Default themes ship with WordPress
+wp-data/wp-content/themes/twentytwenty*/
+
+# Secrets / env
+.env
+*.env
+wp-config.php
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.log

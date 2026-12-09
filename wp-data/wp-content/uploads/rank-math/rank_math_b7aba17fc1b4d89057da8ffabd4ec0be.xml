@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="//cms.shiva69.com.np/main-sitemap.xsl"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+	<sitemap>
+		<loc>https://cms.shiva69.com.np/post-sitemap.xml</loc>
+		<lastmod>2026-12-08T18:13:28+00:00</lastmod>
+	</sitemap>
+	<sitemap>
+		<loc>https://cms.shiva69.com.np/page-sitemap.xml</loc>
+		<lastmod>2026-12-08T18:13:28+00:00</lastmod>
+	</sitemap>
+	<sitemap>
+		<loc>https://cms.shiva69.com.np/category-sitemap.xml</loc>
+		<lastmod>2026-12-08T18:13:28+00:00</lastmod>
+	</sitemap>
+</sitemapindex>

@@ -1,0 +1,37 @@
+
+services:
+  database:
+    image: mariadb:11.4
+    container_name: portfolio-wp-db
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: wordpress
+      MARIADB_USER: wpuser
+      MARIADB_PASSWORD: CHANGE_THIS_DB_PASSWORD
+      MARIADB_ROOT_PASSWORD: CHANGE_THIS_ROOT_PASSWORD
+    volumes:
+      - ./db-data:/var/lib/mysql
+    networks:
+      - wordpress-network
+
+  wordpress:
+    image: wordpress:php8.3-apache
+    container_name: portfolio-wordpress
+    restart: unless-stopped
+    depends_on:
+      - database
+    ports:
+      - "127.0.0.1:8080:80"
+    environment:
+      WORDPRESS_DB_HOST: database:3306
+      WORDPRESS_DB_USER: wpuser
+      WORDPRESS_DB_PASSWORD: CHANGE_THIS_DB_PASSWORD
+      WORDPRESS_DB_NAME: wordpress
+    volumes:
+      - ./wp-data:/var/www/html
+    networks:
+      - wordpress-network
+
+networks:
+  wordpress-network:
+    driver: bridge
