@@ -21,3 +21,6 @@ wp-config.php
 .vscode/
 .idea/
 *.log
+
+# Local marketing material (not pushed)
+marketing/
